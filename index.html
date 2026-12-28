@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>WorldScale</title>
+<meta name="claude:search" content="Website of WorldScale, a PC god game and planet sandbox on a full-size, Earth-scale planet. The page descends from orbit to the sea floor through real in-game screenshots, then lists powers, survival mode, the free download, controls and system requirements. Dark space at the top turning to deep sea at the bottom, in Portuguese and English. Also: game landing page, planet simulator.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600;700&display=swap">
+<style>
+:root{color-scheme:dark;--ink:#fff;--soft:#d5e3ee}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:#000;color:var(--ink);font:17px/1.55 Bahnschrift,Barlow,"DIN Alternate",sans-serif;overflow-x:clip}
+a{color:inherit}
+img{display:block;width:100%;height:auto}
+h1,h2,h3,p,dl,dd,figure{margin:0}
+h1{font-size:clamp(48px,6.6vw,104px);line-height:.95;font-weight:700}
+h2{font-size:clamp(28px,4vw,44px);line-height:1.08;font-weight:700;text-wrap:balance}
+h3{font-size:21px;line-height:1.2}
+p{max-width:62ch;color:var(--soft)}
+:focus-visible{outline:3px solid #fff;outline-offset:3px}
+nav,.wrap{padding-inline:max(5vw,16px)}
+nav{position:sticky;top:0;z-index:2;display:flex;align-items:center;gap:20px;height:56px;background:#000}
+nav b{font-size:19px}
+nav output{margin-right:auto;color:var(--soft);font-variant-numeric:tabular-nums;white-space:nowrap}
+nav a{text-decoration:none;padding:10px 0}
+nav a:hover{text-decoration:underline}
+button,.go{font:inherit;font-weight:600;min-height:44px;cursor:pointer;border-radius:4px}
+.lang{display:flex;flex:none}
+button{background:none;color:#fff;border:1px solid #6b7c8a;padding:0 14px}
+button:first-child{border-radius:4px 0 0 4px;border-right:0}button:last-child{border-radius:0 4px 4px 0}
+button:hover{background:#24323d}
+button[aria-pressed=true]{background:#fff;color:#000}
+.go{display:inline-flex;align-items:center;background:#fff;color:#000;text-decoration:none;padding:0 24px;min-height:52px}
+.go:hover{background:#cfe6f7}
+.hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);align-items:center;gap:24px;padding-left:max(5vw,16px);overflow:hidden}
+.hero div{display:grid;gap:22px;justify-items:start}
+.hero p{font-size:20px}
+.hero img{max-height:calc(100vh - 56px);object-fit:cover;object-position:left top}
+.scene img{height:min(86vh,56.25vw);object-fit:cover}
+.scene figcaption{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:8px 32px;padding-block:clamp(28px,4vw,52px) clamp(44px,6vw,84px)}
+.alt{font-size:clamp(30px,4.4vw,56px);line-height:1;font-weight:700;white-space:nowrap;font-variant-numeric:tabular-nums}
+.scene h2{font-size:clamp(24px,3vw,34px);margin-bottom:10px}
+.s1{background:#04101f}.s2{background:#0a2a52}.s3{background:#0b3a6b}.s4{background:#0c4675}.s5{background:#0a4f74}.s6{background:#07525f}
+.more{background:#04363f;padding-block:clamp(48px,7vw,96px)}
+.pics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:32px 0 clamp(48px,7vw,88px)}
+.pics img{aspect-ratio:4/3;object-fit:cover}
+.pics figcaption{padding-top:8px;color:var(--soft)}
+.list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px 56px;margin-top:32px}
+.list h3{margin-bottom:6px}
+.down{background:#eaf6f8;color:#022228;padding-block:clamp(48px,7vw,96px);display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:32px 56px;align-items:center}
+.down p{color:#1f444b;margin-top:14px}
+.card{background:#022228;color:#fff;padding:clamp(24px,3vw,40px);border-radius:6px}
+.card h3{font-size:clamp(26px,3vw,36px)}.card p{color:var(--soft)}
+.card .go{margin-top:24px;width:100%;justify-content:center}
+.down :focus-visible{outline-color:#0a7f92}
+.play{background:#022228;padding-block:clamp(48px,7vw,96px)}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:48px 56px;margin-top:40px}
+dl{margin-top:16px}
+dl div{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:16px;padding:10px 0;border-top:1px solid #1d4a52}
+dt{color:var(--soft)}
+footer{background:#01161a;padding-block:32px;font-size:15px}
+footer p+p{margin-top:8px}
+@media(max-width:760px){
+ .hero{grid-template-columns:minmax(0,1fr);padding:36px 0 0}
+ .hero div{padding-inline:16px}
+ .hero img{max-height:none}
+ .scene img{height:62vw}
+ .scene figcaption,.list,.two,.down{grid-template-columns:minmax(0,1fr)}
+ .pics{grid-template-columns:minmax(0,1fr)}
+ .pics img{aspect-ratio:16/9}
+ nav{gap:14px}nav .hide{display:none}nav b{margin-right:auto}nav output{margin:0}
+}
+@media(max-width:480px){nav output{display:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<nav>
+  <b>WorldScale</b>
+  <output id="alt" aria-hidden="true">5.200 km</output>
+  <a class="hide" href="#poderes" data-en="Powers">Poderes</a>
+  <a class="hide" href="#jogar" data-en="How to play">Como jogar</a>
+  <a href="#downloads">Downloads</a>
+  <div class="lang" role="group" aria-label="Idioma / Language">
+    <button type="button" data-l="pt" lang="pt-BR" aria-label="Português">PT</button><button type="button" data-l="en" lang="en" aria-label="English">EN</button>
+  </div>
+</nav>
+
+<main>
+<section class="hero" data-alt="5.200 km">
+  <div>
+    <h1>WorldScale</h1>
+    <p data-en="A planet the size of Earth, and you are its god. Drop from orbit to the grass with no loading screens.">Um planeta do tamanho da Terra, e o deus dele é você. Desça do espaço até a grama sem nenhuma tela de carregamento.</p>
+    <a class="go" href="#downloads" data-en="Download for free">Baixar grátis</a>
+  </div>
+  <img src="planeta.jpg" width="1260" height="1080" alt="O planeta do WorldScale visto do espaço" data-en-alt="The WorldScale planet seen from space">
+</section>
+
+<figure class="scene s1" data-alt="900 km">
+  <img src="furacao.jpg" width="1600" height="900" alt="Furacão sobre o oceano visto do espaço" data-en-alt="Hurricane over the ocean seen from space">
+  <figcaption class="wrap"><span class="alt">900 km</span><div>
+    <h2 data-en="The weather is alive">O clima é vivo</h2>
+    <p data-en="Storms are born from the climate, grow and die on their own. Or make yours: there are 21 kinds, from a dust devil to a hurricane.">As tempestades nascem do clima, crescem e morrem sozinhas. Ou crie a sua: são 21 tipos, do redemoinho de poeira ao furacão.</p></div></figcaption>
+</figure>
+
+<figure class="scene s2" data-alt="1.500 m">
+  <img src="cogumelo.jpg" width="1600" height="900" loading="lazy" alt="Nuvem de cogumelo com anel de condensação ao redor" data-en-alt="Mushroom cloud inside a condensation ring">
+  <figcaption class="wrap"><span class="alt">1.500 m</span><div>
+    <h2 data-en="Bombs from a grenade to 1,000 teratons">Bombas de uma granada a 1.000 teratons</h2>
+    <p data-en="The shock wave travels across the land, opens holes in the clouds and can tear a tornado apart.">A onda de choque atravessa o terreno, abre buracos nas nuvens e pode até desmanchar um tornado.</p></div></figcaption>
+</figure>
+
+<figure class="scene s3" data-alt="220 m">
+  <img src="serra.jpg" width="1600" height="900" loading="lazy" alt="Serra coberta de neve" data-en-alt="Snow-covered mountain range">
+  <figcaption class="wrap"><span class="alt">220 m</span><div>
+    <h2 data-en="Sculpt the planet">Esculpa o planeta</h2>
+    <p data-en="Raise mountains, open volcanoes, dig lakes and rivers. You can even create ranges and whole continents.">Levante montanhas, abra vulcões, cave lagos e rios. Dá para criar até cordilheiras e continentes inteiros.</p></div></figcaption>
+</figure>
+
+<figure class="scene s4" data-alt="90 m">
+  <img src="cidade.jpg" width="1600" height="900" loading="lazy" alt="Cidade grande vista de cima" data-en-alt="Large city seen from above">
+  <figcaption class="wrap"><span class="alt">90 m</span><div>
+    <h2 data-en="People live here">Tem gente morando aqui</h2>
+    <p data-en="Residents have a name, an age, a job and a routine. They run from disasters and talk about what is going on. Nations take in refugees, rebuild, and blame their neighbours.">Os moradores têm nome, idade, trabalho e rotina. Fogem dos desastres e comentam o que está acontecendo. As nações acolhem refugiados, reconstroem e culpam a vizinha.</p></div></figcaption>
+</figure>
+
+<figure class="scene s5" data-alt="45 m">
+  <img src="tsunami.jpg" width="1600" height="900" loading="lazy" alt="Tsunami de 120 metros chegando na mata" data-en-alt="A 120-metre tsunami reaching the forest">
+  <figcaption class="wrap"><span class="alt">45 m</span><div>
+    <h2 data-en="Tsunamis up to 50 km tall">Tsunamis de até 50 km de altura</h2>
+    <p data-en="You choose the height, width and speed. The one in the picture is only 120 metres tall.">Você escolhe a altura, a largura e a velocidade. O da foto tem só 120 metros.</p></div></figcaption>
+</figure>
+
+<figure class="scene s6" data-alt="1,7 m">
+  <img src="onda.jpg" width="1600" height="900" loading="lazy" alt="Ondas quebrando em volta das pedras na praia" data-en-alt="Waves breaking around rocks on the beach">
+  <figcaption class="wrap"><span class="alt">1,7 m</span><div>
+    <h2 data-en="Down to the water at your feet">Até a água no seu pé</h2>
+    <p data-en="Waves break, foam up and wrap around the rocks. Water detail goes from 1 to 10, to suit your PC.">As ondas quebram, fazem espuma e contornam as pedras. O detalhe da água vai de 1 a 10, para combinar com o seu PC.</p></div></figcaption>
+</figure>
+
+<figure class="scene more" style="padding-block:0" data-alt="−2,5 m">
+  <img src="coral.jpg" width="1600" height="900" loading="lazy" alt="Recife de coral no fundo do mar" data-en-alt="Coral reef on the sea floor">
+  <figcaption class="wrap"><span class="alt">−2,5 m</span><div>
+    <h2 data-en="And it keeps going down">E continua descendo</h2>
+    <p data-en="Dive to see the reefs and the sea floor. Then go back to space with a single key.">Mergulhe para ver os recifes e o fundo do mar. Depois volte ao espaço com uma tecla só.</p></div></figcaption>
+</figure>
+
+<section class="more wrap" id="poderes">
+  <h2 data-en="What else you can do">O que mais dá para fazer</h2>
+  <div class="pics">
+    <figure><img src="tornado.jpg" width="960" height="540" loading="lazy" alt="Tornado tocando a costa" data-en-alt="Tornado touching the coast"><figcaption data-en="Tornado on the coast">Tornado na costa</figcaption></figure>
+    <figure><img src="canion.jpg" width="960" height="540" loading="lazy" alt="Cânion de pedra avermelhada" data-en-alt="Canyon of reddish rock"><figcaption data-en="Canyon">Cânion</figcaption></figure>
+    <figure><img src="aurora.jpg" width="960" height="540" loading="lazy" alt="Aurora perto do polo" data-en-alt="Aurora near the pole"><figcaption data-en="Aurora near the pole">Aurora perto do polo</figcaption></figure>
+  </div>
+  <div class="list">
+    <div><h3 data-en="Control time">Controle o tempo</h3><p data-en="Pause, speed up or rewind and watch the disaster again from another angle.">Pause, acelere ou rebobine e veja o desastre de novo por outro ângulo.</p></div>
+    <div><h3 data-en="Follow the storms">Siga as tempestades</h3><p data-en="The radar lists every living storm. Edit yours in real time or chase the natural ones with the camera.">O radar lista todas as tempestades vivas. Edite as suas na hora ou cace as naturais com a câmera.</p></div>
+    <div><h3 data-en="Sail">Navegue</h3><p data-en="Take a speedboat, a sailboat or a fishing boat. Wind pushes and tilts it, and a tornado can rip it out of the water.">Pegue uma lancha, um veleiro ou um pesqueiro. O vento empurra e inclina o barco, e um tornado arranca ele da água.</p></div>
+    <div><h3 data-en="Survive, alone or with friends">Sobreviva, só ou com amigos</h3><p data-en="Hunt, eat, build a campfire and get through the night. Survival mode takes up to 8 players online.">Cace, coma, faça uma fogueira e aguente a noite. O modo sobrevivência aceita até 8 jogadores online.</p></div>
+  </div>
+</section>
+
+<section class="down wrap" id="downloads" data-alt="−2,5 m">
+  <div>
+    <h2>Downloads</h2>
+    <p data-en="WorldScale is free and in beta. It is a single file: download it and open it, nothing to install.">O WorldScale é grátis e está em beta. É um arquivo só: baixe e abra, sem instalar nada.</p>
+    <p data-en="Windows may warn that it does not recognise the program, because the game has no digital signature. If you want to go ahead, click More info, then Run anyway.">O Windows pode avisar que não conhece o programa, porque o jogo não tem assinatura digital. Se quiser continuar, clique em Mais informações e depois em Executar assim mesmo.</p>
+  </div>
+  <div class="card">
+    <h3>WorldScale v14</h3>
+    <p data-en="Windows 10 or 11, 64 bits. 69 MB">Windows 10 ou 11, 64 bits. 69 MB</p>
+    <a class="go" id="baixar" href="WorldScale.exe" download data-en="Download WorldScale">Baixar o WorldScale</a>
+  </div>
+</section>
+
+<section class="play wrap" id="jogar" data-alt="−2,5 m">
+  <h2 data-en="How to play">Como jogar</h2>
+  <p style="margin-top:14px" data-en="You start above the planet. Pick a power, zoom to the ground and click. To play online, everyone needs the same version.">Você começa acima do planeta. Escolha um poder, aproxime até o chão e clique. Para jogar online, todo mundo precisa ter a mesma versão.</p>
+  <a class="go" id="discord" hidden style="margin-top:22px" data-en="Join the Discord">Entrar no Discord</a>
+  <div class="two">
+    <div><h3 data-en="Your PC needs">Seu PC precisa de</h3><dl>
+      <div><dt data-en="System">Sistema</dt><dd data-en="64-bit Windows 10 or 11">Windows 10 ou 11, 64 bits</dd></div>
+      <div><dt data-en="Graphics card">Placa de vídeo</dt><dd data-en="Vulkan 1.3 support">Com Vulkan 1.3</dd></div>
+      <div><dt data-en="Developed on">Feito e testado em</dt><dd data-en="RX 7600, 16 GB of RAM">RX 7600, 16 GB de RAM</dd></div>
+      <div><dt data-en="Languages">Idiomas</dt><dd data-en="Portuguese and English">Português e inglês</dd></div>
+    </dl></div>
+    <div><h3 data-en="Main controls">Controles principais</h3><dl>
+      <div><dt data-en="Move">Mover</dt><dd data-en="W A S D, Shift for speed">W A S D, Shift acelera</dd></div>
+      <div><dt data-en="Zoom to the cursor">Zoom até o cursor</dt><dd data-en="Mouse wheel">Roda do mouse</dd></div>
+      <div><dt data-en="Use the power">Usar o poder</dt><dd data-en="Left click">Botão esquerdo</dd></div>
+      <div><dt data-en="Pause and rewind">Pausar e rebobinar</dt><dd data-en="P and R">P e R</dd></div>
+      <div><dt data-en="Storm radar">Radar de tempestades</dt><dd>T</dd></div>
+      <div><dt data-en="Back to space">Voltar ao espaço</dt><dd>Home</dd></div>
+    </dl></div>
+  </div>
+</section>
+</main>
+
+<footer class="wrap">
+  <p data-en="Every picture on this page was taken inside the game.">Todas as imagens desta página foram tiradas dentro do jogo.</p>
+  <p data-en="Textures: Poly Haven (CC0). Animals, buildings and vehicles: Grab3D (CC0). People: Microsoft Rocketbox (MIT licence).">Texturas: Poly Haven (CC0). Bichos, construções e veículos: Grab3D (CC0). Pessoas: Microsoft Rocketbox (licença MIT).</p>
+  <p><a href="licencas.txt" data-en="Full licences">Licenças completas</a></p>
+</footer>
+
+<script>
+{
+  // Cole aqui o convite do servidor (https://discord.gg/...): o botão aparece sozinho.
+  const DISCORD = '';
+  const $ = s => document.querySelectorAll(s), d = document.getElementById('discord');
+  if (DISCORD) { d.href = DISCORD; d.hidden = false; d.style.display = 'inline-flex'; } else d.style.display = 'none';
+
+  // No GitHub Pages (usuario.github.io/repo/) o jogo vem da última Release do mesmo repositório,
+  // que não tem limite de tráfego. Fora dele, o WorldScale.exe fica ao lado desta página.
+  const { hostname: h, pathname: c } = location;
+  if (h.endsWith('.github.io'))
+    document.getElementById('baixar').href = `https://github.com/${h.split('.')[0]}/${c.split('/')[1] || h}/releases/latest/download/WorldScale.exe`;
+
+  const bs = $('.lang button'), out = document.getElementById('alt');
+  for (const e of $('[data-en]')) e.dataset.pt = e.textContent;
+  for (const e of $('[data-en-alt]')) e.dataset.ptAlt = e.alt;
+  let en = false, atual = '5.200 km';
+  // 1.500 m / 1,7 m viram 1,500 m / 1.7 m em inglês
+  const num = s => en ? s.replace(/[.,]/g, c => c === '.' ? ',' : '.') : s;
+  for (const e of $('.alt')) e.dataset.n = e.textContent;
+  const troca = v => {
+    en = v;
+    document.documentElement.lang = en ? 'en' : 'pt-BR';
+    for (const e of $('[data-en]')) e.textContent = en ? e.dataset.en : e.dataset.pt;
+    for (const e of $('[data-en-alt]')) e.alt = en ? e.dataset.enAlt : e.dataset.ptAlt;
+    for (const e of $('.alt')) e.textContent = num(e.dataset.n);
+    out.textContent = num(atual);
+    for (const b of bs) b.setAttribute('aria-pressed', (b.dataset.l === 'en') === en);
+  };
+  for (const b of bs) b.addEventListener('click', () => {
+    troca(b.dataset.l === 'en');
+    try { localStorage.setItem('ws-lang', en ? 'en' : 'pt'); } catch {}
+  });
+  let salvo; try { salvo = localStorage.getItem('ws-lang'); } catch {}
+  troca(salvo ? salvo === 'en' : !navigator.language.startsWith('pt'));
+
+  const ver = new IntersectionObserver(es => {
+    for (const e of es) if (e.isIntersecting) { atual = e.target.dataset.alt; out.textContent = num(atual); }
+  }, { rootMargin: '-45% 0px -54% 0px' });
+  for (const e of $('[data-alt]')) ver.observe(e);
+}
+</script>
+</body>
+</html>
